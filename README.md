@@ -128,7 +128,7 @@ npx serve .
 
 ## Author
 
-**Nancy**
+**Navish**
 
 Feedback and suggestions are welcome.
 
